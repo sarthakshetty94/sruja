@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.18.0](https://github.com/sruja-ai/sruja/compare/sruja-v0.17.1...sruja-v0.18.0) (2026-12-29)
+
+
+### Features
+
+* **canvas:** connect by asking which block; accept a drop anywhere on a block ([#1227](https://github.com/sruja-ai/sruja/issues/1227)) ([901b88d](https://github.com/sruja-ai/sruja/commit/901b88de7e5495136e662920bafc7e50498fa4a8))
+* **canvas:** inspect direct connections from a focused block ([#1215](https://github.com/sruja-ai/sruja/issues/1215)) ([4660a14](https://github.com/sruja-ai/sruja/commit/4660a14fde23655003a04725ccd7479eb37c1bf2))
+* **model:** preview direct database access against an accepted decision ([#1214](https://github.com/sruja-ai/sruja/issues/1214)) ([bbe1ca3](https://github.com/sruja-ai/sruja/commit/bbe1ca363ef09a92db48df2d73891afc1c5e9218))
+* **share:** add people inline in Share and show who has access ([#1207](https://github.com/sruja-ai/sruja/issues/1207)) ([9a8d6e4](https://github.com/sruja-ai/sruja/commit/9a8d6e4fed717ea8854f7f5917c4d96fc8693e4a))
+
+
+### Bug Fixes
+
+* **a11y:** make QuickAdd results selectable without nested buttons ([#1226](https://github.com/sruja-ai/sruja/issues/1226)) ([b6826e4](https://github.com/sruja-ai/sruja/commit/b6826e48db38c9a40d110fc6956689e27d9dc969))
+* **canvas:** keep nested headers and band labels clear at low zoom ([#1205](https://github.com/sruja-ai/sruja/issues/1205)) ([32f84f4](https://github.com/sruja-ai/sruja/commit/32f84f40ba101105ef6d78cec52ce44a2b445297)), refs [#974](https://github.com/sruja-ai/sruja/issues/974)
+* **canvas:** make a drawing's first fit one move, with its top clear of the head of the canvas ([#1212](https://github.com/sruja-ai/sruja/issues/1212)) ([6002c64](https://github.com/sruja-ai/sruja/commit/6002c64a071e7e65123f2de177fdba7b39448713)), refs [#974](https://github.com/sruja-ai/sruja/issues/974)
+* **cli:** bundle locked dependencies and verify offline installs ([#1236](https://github.com/sruja-ai/sruja/issues/1236)) ([40691c3](https://github.com/sruja-ai/sruja/commit/40691c325f63147f16e6689028c31efb93fc0bc9))
+* **cli:** disclose unread project links in architecture context ([#1209](https://github.com/sruja-ai/sruja/issues/1209)) ([61df402](https://github.com/sruja-ai/sruja/commit/61df4027269fd0d90b8356a89ca3d2cb140f0f14)), refs [#1130](https://github.com/sruja-ai/sruja/issues/1130)
+* **history:** flag layout and comment changes in full timeline revisions ([#1210](https://github.com/sruja-ai/sruja/issues/1210)) ([ba2c6eb](https://github.com/sruja-ai/sruja/commit/ba2c6eb247da723dc8e62f6dcdf135208e2c5fcf))
+
 ## [0.17.1](https://github.com/sruja-ai/sruja/compare/sruja-v0.17.0...sruja-v0.17.1) (2026-12-28)
 
 
